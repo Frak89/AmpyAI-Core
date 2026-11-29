@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "creator-medusa-001",
+  "kind": "stimulus",
+  "observer": {
+    "it": "Medusa",
+    "en": "Jellyfish",
+    "descriptionIt": "Organismo traslucido con movimento pulsante.",
+    "descriptionEn": "Translucent organism with pulsing movement."
+  },
+  "assets": {
+    "visual": "body.glb",
+    "image": "image.png",
+    "audio": "sound.wav"
+  },
+  "traits": {
+    "radius": 0.4,
+    "movementSpeed": 0.1,
+    "luminosity": 0.7,
+    "energyExchange": 0
+  },
+  "learning": {
+    "labelsVisibleToAgents": false,
+    "pairedLabelStimuli": false
+  },
+  "license": "creator-owned"
+}
